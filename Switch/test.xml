@@ -1,0 +1,30 @@
+<EstimateExport>
+    <EstimateHeader>
+        <ExportTime>2026-02-26T13:20:10.330</ExportTime>
+    </EstimateHeader>
+    <Estimates>
+        <EstimateImage>
+            <ImageID>28171</ImageID>
+            <EstimateNumber>E219218</EstimateNumber>
+            <ComponentNumber>1</ComponentNumber>
+            <FileName>\\sf-file18\CurrentYear\QIP\E219218</FileName>
+            <FileType>Estimate Folder</FileType>
+            <FileSize>0</FileSize>
+            <Createdatim>2026-02-18T15:03:25.553</Createdatim>
+            <CreateOpr/>
+            <JobNumber/>
+            <ImageTypeCode>050</ImageTypeCode>
+        </EstimateImage>
+    </Estimates>
+    <ReasonFlag>
+        <IsInsert>0</IsInsert>
+        <IsDelete>0</IsDelete>
+        <ComponentNumberChanged>0</ComponentNumberChanged>
+        <FileNameChanged>0</FileNameChanged>
+        <FileTypeChanged>0</FileTypeChanged>
+        <ImageTypeCodeChanged>0</ImageTypeCodeChanged>
+        <OldValues/>
+        <NewValues/>
+        <TriggerReason>UPDATE</TriggerReason>
+    </ReasonFlag>
+</EstimateExport>
