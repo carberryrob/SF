@@ -1,4 +1,4 @@
-// Rob Carberry 11.30.2026
+// Rob Carberry 12.17.2026
 
 var template = [
   "ACMIN_LH_1s",
@@ -182,6 +182,7 @@ var template = [
   "LH-PRT-GEN-70-KM1",
   "LH-PRT-GEN-70-KM1_4.4",
   "LN-STLR_EMP_APP_NO_LOGO",
+  "LN-STLR_ENV_NT_DROP_CAT",
   "MARLH-V-1",
   "MWPH-2PT_NCR",
   "MWPH-2PT_NCR_3HD_LFT",
@@ -207,6 +208,7 @@ var template = [
   "PBCU-ENV_9_WNDW_RSR",
   "PBCU-LTRHD_1S",
   "PBCU-THNK_U_FLDER",
+  "PBCU-ENV_9_WNDW_RSR",
   "PBI-LTRHD",
   "P_CARD_5.5x8.5_4.4UC",
   "PEAK-2PT_4x6",
@@ -294,9 +296,12 @@ var template = [
   "UMBC_10RevWin_001",
   "UMB-NT_CRD_PLS_A2-BLNK_ENV",
   "UMB-ENV_10_CAMP_MAIL",
-  "UMB_LH_2026", 
+  "UMB_LH_2026",
+  "UMB-LH_4C_1S",
   "UMB-PAD_CAMP_MAP",
   "UMB-PAD_MEMO",
+  "UBALT_LTH_MONARCH",
+  "UBALT_ENV_MONARCH",
   "UNUR_ENV_#10_SPWIN_01",
   "UU_BKLT_12PG_4x8.75_4.4",
   "UU_BKLT_12PG_8.5x11_4.4",
