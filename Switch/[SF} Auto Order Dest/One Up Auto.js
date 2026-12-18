@@ -297,6 +297,7 @@ var template = [
   "UMB-NT_CRD_PLS_A2-BLNK_ENV",
   "UMB-ENV_10_CAMP_MAIL",
   "UMB_LH_2026",
+  "UMB-LH_4C_1S",
   "UMB-PAD_CAMP_MAP",
   "UMB-PAD_MEMO",
   "UBALT_LTH_MONARCH",
