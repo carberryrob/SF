@@ -1,4 +1,4 @@
-// Rob Carberry 12.17.2026
+// Rob Carberry 12.18.2026
 
 var template = [
   "ACMIN_LH_1s",
@@ -59,6 +59,8 @@ var template = [
   "ASSOC-NOTE_CRD",
   "ASSOC-PRT_GetInv",
   "BALF_#10REG",
+  "BBB_#10_REG",
+  "BBB_LH",
   "BRKGRV_APP",
   "BGRV_AdvDir",
   "BGRV-BRO_FAQ_BIFLD",
